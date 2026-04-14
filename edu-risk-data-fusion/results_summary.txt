@@ -1,0 +1,7 @@
+Results Summary
+
+We found that there are noticeable relationships between socioeconomic variables and graduation rates. In general, higher income and higher education levels were associated with better outcomes, while higher poverty rates were linked to lower graduation rates.
+
+One thing that stood out to us was how much clearer these relationships became after combining the datasets. Looking at each dataset separately did not show the same patterns as clearly.
+
+For this project, we focused more on exploring the data and understanding these patterns rather than building a full prediction model.
